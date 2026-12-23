@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible Codex Builder problem
+title: "[Bug] "
+labels: []
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include OS, Python, Git and Codex versions. Remove credentials and private data.
